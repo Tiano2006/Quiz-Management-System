@@ -1,0 +1,4 @@
+<?php require 'config/db.php'; require 'partials.php'; html_start('QuizLink'); ?>
+<div class="hero mb-4"><div class="row align-items-center"><div class="col-lg-8"><h1 class="display-5 fw-bold">Connected Quiz Management System</h1><p class="lead">One MySQL database shared by the PHP web system and the Visual Studio 2022 desktop app.</p><a href="login.php" class="btn btn-light pill px-4">Start Quiz</a></div><div class="col-lg-4 text-lg-end"><div class="stat">Web + Desktop</div><p>same quizzes, same users, same results</p></div></div></div>
+<div class="row g-4"><div class="col-md-4"><div class="cardx p-4"><h4>Subjects</h4><p>Math, Filipino, Science.</p></div></div><div class="col-md-4"><div class="cardx p-4"><h4>Difficulties</h4><p>Easy, Medium, Hard.</p></div></div><div class="col-md-4"><div class="cardx p-4"><h4>Shuffle</h4><p>Choose 20, 30, or 50 random items.</p></div></div></div>
+<?php html_end(); ?>
