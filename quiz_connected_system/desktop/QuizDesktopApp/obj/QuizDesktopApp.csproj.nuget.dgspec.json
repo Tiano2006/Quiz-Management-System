@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\QuizDesktopApp.csproj": {}
+    "C:\\Users\\Casterly209\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\QuizDesktopApp.csproj": {}
   },
   "projects": {
-    "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\QuizDesktopApp.csproj": {
+    "C:\\Users\\Casterly209\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\QuizDesktopApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\QuizDesktopApp.csproj",
+        "projectUniqueName": "C:\\Users\\Casterly209\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\QuizDesktopApp.csproj",
         "projectName": "QuizDesktopApp",
-        "projectPath": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\QuizDesktopApp.csproj",
+        "projectPath": "C:\\Users\\Casterly209\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\QuizDesktopApp.csproj",
         "packagesPath": "C:\\Users\\Casterly209\\.nuget\\packages\\",
-        "outputPath": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\obj\\",
+        "outputPath": "C:\\Users\\Casterly209\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -44,7 +44,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.200"
       },
       "frameworks": {
         "net6.0-windows7.0": {
@@ -96,7 +96,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.300\\RuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203\\RuntimeIdentifierGraph.json"
         }
       }
     }
