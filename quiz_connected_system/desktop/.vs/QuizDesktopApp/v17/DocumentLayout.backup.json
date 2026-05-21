@@ -1,44 +1,44 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\",
+  "WorkspaceRootPath": "C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|c:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\quizdesktopapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|c:\\xampp\\htdocs\\quiz_system_v2\\quiz-management-system\\quiz_connected_system\\desktop\\quizdesktopapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|solutionrelative:quizdesktopapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|c:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\quizdesktopapp\\studentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|c:\\xampp\\htdocs\\quiz_system_v2\\quiz-management-system\\quiz_connected_system\\desktop\\quizdesktopapp\\studentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|solutionrelative:quizdesktopapp\\studentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|c:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\quizdesktopapp\\quizdesktopapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|c:\\xampp\\htdocs\\quiz_system_v2\\quiz-management-system\\quiz_connected_system\\desktop\\quizdesktopapp\\quizdesktopapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
       "RelativeMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|solutionrelative:quizdesktopapp\\quizdesktopapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\quizdesktopapp\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\quizdesktopapp\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|solutionrelative:quizdesktopapp\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\quizdesktopapp\\quiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\quizdesktopapp\\quiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|solutionrelative:quizdesktopapp\\quiz.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|c:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\quizdesktopapp\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|c:\\xampp\\htdocs\\quiz_system_v2\\quiz-management-system\\quiz_connected_system\\desktop\\quizdesktopapp\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|solutionrelative:quizdesktopapp\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\quizdesktopapp\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\quizdesktopapp\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|solutionrelative:quizdesktopapp\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\quizdesktopapp\\studentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\quizdesktopapp\\studentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|solutionrelative:quizdesktopapp\\studentdashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\quizdesktopapp\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\quizdesktopapp\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{7A9FB4E3-8F4F-4D5F-9C1D-1924F35CF7E9}|QuizDesktopApp\\QuizDesktopApp.csproj|solutionrelative:quizdesktopapp\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -68,22 +68,21 @@
               "DocumentIndex": 1,
               "Title": "Microsoft.Common.CurrentVersion.targets",
               "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
               "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
-              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
               "ViewState": "AgIAAAMVAAAAAAAAAAAhwBIVAAAEAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2026-05-20T11:46:32.875Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-20T11:46:32.875Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "Quiz.cs [Design]",
-              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\Quiz.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\Quiz.cs",
               "RelativeDocumentMoniker": "QuizDesktopApp\\Quiz.cs",
               "ToolTip": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\Quiz.cs [Design]",
-              "RelativeToolTip": "QuizDesktopApp\\Quiz.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\quiz_connected_system\\desktop\\QuizDesktopApp\\Quiz.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-20T10:30:21.446Z"
             },
@@ -91,10 +90,10 @@
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "Result.cs [Design]",
-              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\Result.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\Result.cs",
               "RelativeDocumentMoniker": "QuizDesktopApp\\Result.cs",
               "ToolTip": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\Result.cs [Design]",
-              "RelativeToolTip": "QuizDesktopApp\\Result.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\quiz_connected_system\\desktop\\QuizDesktopApp\\Result.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-20T10:22:34.232Z"
             },
@@ -102,9 +101,9 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "StudentDashboard.cs",
-              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\StudentDashboard.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\StudentDashboard.cs",
               "RelativeDocumentMoniker": "QuizDesktopApp\\StudentDashboard.cs",
-              "ToolTip": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\StudentDashboard.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\StudentDashboard.cs",
               "RelativeToolTip": "QuizDesktopApp\\StudentDashboard.cs",
               "ViewState": "AgIAAA8AAAAAAAAAAAAIwBoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -115,10 +114,10 @@
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "AdminDashboard.cs [Design]",
-              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\AdminDashboard.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\AdminDashboard.cs",
               "RelativeDocumentMoniker": "QuizDesktopApp\\AdminDashboard.cs",
               "ToolTip": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\AdminDashboard.cs [Design]",
-              "RelativeToolTip": "QuizDesktopApp\\AdminDashboard.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\quiz_connected_system\\desktop\\QuizDesktopApp\\AdminDashboard.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-20T09:58:43.962Z"
             },
@@ -126,10 +125,10 @@
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "StudentDashboard.cs [Design]",
-              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\StudentDashboard.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\StudentDashboard.cs",
               "RelativeDocumentMoniker": "QuizDesktopApp\\StudentDashboard.cs",
               "ToolTip": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\StudentDashboard.cs [Design]",
-              "RelativeToolTip": "QuizDesktopApp\\StudentDashboard.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\quiz_connected_system\\desktop\\QuizDesktopApp\\StudentDashboard.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-20T09:58:27.252Z"
             },
@@ -137,9 +136,9 @@
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "login.cs",
-              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\login.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\login.cs",
               "RelativeDocumentMoniker": "QuizDesktopApp\\login.cs",
-              "ToolTip": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\login.cs",
+              "ToolTip": "C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\login.cs",
               "RelativeToolTip": "QuizDesktopApp\\login.cs",
               "ViewState": "AgIAABsAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -150,10 +149,10 @@
               "$type": "Document",
               "DocumentIndex": 7,
               "Title": "login.cs [Design]",
-              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\login.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\login.cs",
               "RelativeDocumentMoniker": "QuizDesktopApp\\login.cs",
               "ToolTip": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\login.cs [Design]",
-              "RelativeToolTip": "QuizDesktopApp\\login.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\quiz_connected_system\\desktop\\QuizDesktopApp\\login.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-20T09:52:04.209Z"
             },
@@ -161,9 +160,9 @@
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "QuizDesktopApp.csproj",
-              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\QuizDesktopApp.csproj",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\QuizDesktopApp.csproj",
               "RelativeDocumentMoniker": "QuizDesktopApp\\QuizDesktopApp.csproj",
-              "ToolTip": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\QuizDesktopApp.csproj",
+              "ToolTip": "C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\QuizDesktopApp.csproj",
               "RelativeToolTip": "QuizDesktopApp\\QuizDesktopApp.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
@@ -173,11 +172,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\Program.cs",
+              "DocumentMoniker": "C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\Program.cs",
               "RelativeDocumentMoniker": "QuizDesktopApp\\Program.cs",
-              "ToolTip": "C:\\xampp\\htdocs\\quiz_system_v2\\quiz_connected_system\\desktop\\QuizDesktopApp\\Program.cs*",
-              "RelativeToolTip": "QuizDesktopApp\\Program.cs*",
-              "ViewState": "AgIAAEQEAAAAAAAAAAAQwFYEAAABAAAAAAAAAA==",
+              "ToolTip": "C:\\xampp\\htdocs\\quiz_system_v2\\Quiz-Management-System\\quiz_connected_system\\desktop\\QuizDesktopApp\\Program.cs",
+              "RelativeToolTip": "QuizDesktopApp\\Program.cs",
+              "ViewState": "AgIAALIEAAAAAAAAAAAcwL8EAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-09T23:48:04.513Z",
               "EditorCaption": ""

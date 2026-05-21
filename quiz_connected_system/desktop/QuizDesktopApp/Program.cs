@@ -1,9 +1,12 @@
-﻿using System;
+﻿using MySqlConnector;
+using System;
 using System.Drawing;
+using System.Collections.Generic;
+using System.Linq;
+using System.Security.Cryptography;
 using System.Text;
 using System.Windows.Forms;
-using MySqlConnector;
-using System.Security.Cryptography;
+using static QuizMasterPro.LoginForm;
 
 namespace QuizMasterPro
 {
@@ -58,6 +61,17 @@ namespace QuizMasterPro
     {
         TextBox txtEmail = new();
         TextBox txtPass = new();
+
+        public class Question
+        {
+            public int Id;
+            public string Text;
+            public string A;
+            public string B;
+            public string C;
+            public string D;
+            public string Answer;
+        }
 
         public LoginForm()
         {
@@ -697,6 +711,211 @@ namespace QuizMasterPro
 
     public class StudentDashboard : Form
     {
+        List<Question> questions = new();
+        int currentIndex = 0;
+        int score = 0;
+        int subjectId = 0;
+
+        Label lblQuestion = new();
+        RadioButton rA = new();
+        RadioButton rB = new();
+        RadioButton rC = new();
+        RadioButton rD = new();
+        Button btnNext = new();
+
+        void LoadQuestions(int subjectId)
+        {
+            questions.Clear();
+
+            using MySqlConnection con = new(Program.Conn);
+            con.Open();
+
+            string sql =
+                "SELECT * FROM questions " +
+                "WHERE subject_id=@id AND difficulty=@diff";
+
+            using MySqlCommand cmd = new(sql, con);
+
+            cmd.Parameters.AddWithValue("@id", subjectId);
+            cmd.Parameters.AddWithValue("@diff", cbDifficulty.Text.ToLower());
+
+            using MySqlDataReader rd = cmd.ExecuteReader();
+
+            while (rd.Read())
+            {
+                questions.Add(new Question
+                {
+                    Id = Convert.ToInt32(rd["id"]),
+                    Text = rd["question_text"].ToString(),
+                    A = rd["option_a"].ToString(),
+                    B = rd["option_b"].ToString(),
+                    C = rd["option_c"].ToString(),
+                    D = rd["option_d"].ToString(),
+                    Answer = rd["correct_option"].ToString()
+                });
+            }
+        }
+
+        void BuildQuizUI()
+        {
+            Panel quiz = new()
+            {
+                Size = new Size(800, 400),
+                Location = new Point(700, 180),
+                BackColor = Color.White
+            };
+
+            if (lblQuestion.Parent != null)
+                return;
+
+            Controls.Add(quiz);
+
+            lblQuestion = new Label()
+            {
+                Text = "Question",
+                Font = new Font(
+                    "Segoe UI",
+                    14,
+                    FontStyle.Bold),
+
+                AutoSize = true,
+                Location = new Point(20, 20)
+            };
+
+            quiz.Controls.Add(lblQuestion);
+
+            rA = new RadioButton()
+            {
+                Location = new Point(20, 80),
+                Width = 600
+            };
+
+            rB = new RadioButton()
+            {
+                Location = new Point(20, 120),
+                Width = 600
+            };
+
+            rC = new RadioButton()
+            {
+                Location = new Point(20, 160),
+                Width = 600
+            };
+
+            rD = new RadioButton()
+            {
+                Location = new Point(20, 200),
+                Width = 600
+            };
+
+            quiz.Controls.Add(rA);
+            quiz.Controls.Add(rB);
+            quiz.Controls.Add(rC);
+            quiz.Controls.Add(rD);
+
+            btnNext = new Button()
+            {
+                Text = "NEXT",
+                Width = 200,
+                Height = 40,
+                Location = new Point(20, 260),
+                BackColor =
+                    Color.FromArgb(0, 180, 216),
+
+                ForeColor = Color.White,
+                FlatStyle = FlatStyle.Flat
+            };
+
+            btnNext.Click +=
+                (s, e) => NextQuestion();
+
+            quiz.Controls.Add(btnNext);
+        }
+
+        void ShowQuestion()
+        {
+            var q = questions[currentIndex];
+
+            lblQuestion.Text = q.Text;
+
+            rA.Text = q.A;
+            rB.Text = q.B;
+            rC.Text = q.C;
+            rD.Text = q.D;
+
+            rA.Checked =
+            rB.Checked =
+            rC.Checked =
+            rD.Checked = false;
+        }
+
+        void NextQuestion()
+        {
+            var q = questions[currentIndex];
+
+            string answer = "";
+
+            if (rA.Checked) answer = "A";
+            else if (rB.Checked) answer = "B";
+            else if (rC.Checked) answer = "C";
+            else if (rD.Checked) answer = "D";
+
+            if (answer == q.Answer.Trim().ToUpper())
+                score++;
+
+            currentIndex++;
+
+            if (currentIndex < questions.Count)
+            {
+                ShowQuestion();
+            }
+            else
+            {
+                SaveResult();
+
+                MessageBox.Show(
+                    $"Finished!\nScore: {score}/{questions.Count}");
+            }
+        }
+
+        void SaveResult()
+        {
+            using MySqlConnection con =
+                new(Program.Conn);
+
+            con.Open();
+
+            string sql =
+                "INSERT INTO attempts " +
+                "(user_id,subject_id,difficulty,score,total_items) " +
+                "VALUES(@u,@s,@d,@sc,@t)";
+
+            using MySqlCommand cmd =
+                new(sql, con);
+
+            cmd.Parameters.AddWithValue(
+                "@u",
+                currentUserId);
+
+            cmd.Parameters.AddWithValue(
+                "@s",
+                subjectId);
+
+            cmd.Parameters.AddWithValue(
+                "@d",
+                cbDifficulty.Text);
+
+            cmd.Parameters.AddWithValue(
+                "@sc",
+                score);
+
+            cmd.Parameters.AddWithValue(
+                "@t",
+                questions.Count);
+
+            cmd.ExecuteNonQuery();
+        }
+
         int currentUserId;
         string currentUserName;
 
@@ -843,93 +1062,161 @@ namespace QuizMasterPro
             return cb;
         }
 
+        public class QuizForm : Form
+        {
+            int userId;
+            string userName;
+            List<LoginForm.Question> questions;
+            int index = 0;
+            int score = 0;
+
+            Label lblQ = new();
+            RadioButton a = new();
+            RadioButton b = new();
+            RadioButton c = new();
+            RadioButton d = new();
+
+            Button btnNext = new();
+
+            public QuizForm(int uid, string name, List<LoginForm.Question> q)
+            {
+                userId = uid;
+                userName = name;
+                questions = q;
+
+                Text = "Quiz Window";
+                Size = new Size(800, 500);
+                StartPosition = FormStartPosition.CenterScreen;
+
+                BuildUI();
+                ShowQ();
+            }
+
+            void BuildUI()
+            {
+                lblQ = new Label()
+                {
+                    Location = new Point(30, 30),
+                    Size = new Size(700, 60),
+                    Font = new Font("Segoe UI", 12, FontStyle.Bold)
+                };
+
+                Controls.Add(lblQ);
+
+                a = new RadioButton() { Location = new Point(30, 120), Width = 600 };
+                b = new RadioButton() { Location = new Point(30, 160), Width = 600 };
+                c = new RadioButton() { Location = new Point(30, 200), Width = 600 };
+                d = new RadioButton() { Location = new Point(30, 240), Width = 600 };
+
+                Controls.Add(a);
+                Controls.Add(b);
+                Controls.Add(c);
+                Controls.Add(d);
+
+                btnNext = new Button()
+                {
+                    Text = "NEXT",
+                    Location = new Point(30, 300),
+                    Width = 200,
+                    BackColor = Color.SteelBlue,
+                    ForeColor = Color.White
+                };
+
+                btnNext.Click += Next;
+                Controls.Add(btnNext);
+            }
+
+            void ShowQ()
+            {
+                var q = questions[index];
+
+                lblQ.Text = q.Text;
+                a.Text = "A. " + q.A;
+                b.Text = "B. " + q.B;
+                c.Text = "C. " + q.C;
+                d.Text = "D. " + q.D;
+            }
+
+            void Next(object sender, EventArgs e)
+            {
+                var q = questions[index];
+
+                string ans = "";
+                if (a.Checked) ans = "A";
+                else if (b.Checked) ans = "B";
+                else if (c.Checked) ans = "C";
+                else if (d.Checked) ans = "D";
+
+                if (ans == q.Answer.Trim().ToUpper())
+                    score++;
+
+                index++;
+
+                if (index < questions.Count)
+                {
+                    ShowQ();
+                }
+                else
+                {
+                    MessageBox.Show($"Score: {score}/{questions.Count}");
+
+                    // 👉 LOGOUT AFTER QUIZ
+                    this.Hide();
+                    new LoginForm().Show();
+                }
+            }
+        }
+
         // START QUIZ
         void StartQuiz(object sender, EventArgs e)
         {
             try
             {
-                Random r = new();
-
-                int total =
-                    int.Parse(cbItems.Text);
-
-                int score =
-                    r.Next(1, total + 1);
-
-                using MySqlConnection con =
-                    new(Program.Conn);
-
+                using MySqlConnection con = new(Program.Conn);
                 con.Open();
 
-                // GET SUBJECT ID
-                int subjectId = 0;
-
                 string getSubject =
-                    "SELECT id FROM subjects "
-                    + "WHERE name = @name";
+                    "SELECT id FROM subjects WHERE name=@name";
 
-                using (MySqlCommand subjectCmd =
-                    new(getSubject, con))
+                using MySqlCommand cmd = new(getSubject, con);
+                cmd.Parameters.AddWithValue("@name", cbSubject.Text);
+
+                object result = cmd.ExecuteScalar();
+
+                if (result == null)
                 {
-                    subjectCmd.Parameters.AddWithValue(
-                        "@name",
-                        cbSubject.Text);
-
-                    object result =
-                        subjectCmd.ExecuteScalar();
-
-                    if (result != null)
-                    {
-                        subjectId =
-                            Convert.ToInt32(result);
-                    }
-                    else
-                    {
-                        MessageBox.Show(
-                            "Subject not found.");
-
-                        return;
-                    }
+                    MessageBox.Show("Subject not found");
+                    return;
                 }
 
-                // INSERT ATTEMPT
-                string sql =
-                    "INSERT INTO attempts " +
-                    "(user_id,subject_id,difficulty,score,total_items) " +
-                    "VALUES(@u,@s,@d,@sc,@t)";
+                subjectId = Convert.ToInt32(result);
 
-                using MySqlCommand cmd =
-                    new(sql, con);
+                LoadQuestions(subjectId);
 
-                cmd.Parameters.AddWithValue(
-                    "@u",
-                    currentUserId);
+                if (questions.Count > int.Parse(cbItems.Text))
+                {
+                    questions = questions.Take(int.Parse(cbItems.Text)).ToList();
+                }
 
-                cmd.Parameters.AddWithValue(
-                    "@s",
-                    subjectId);
+                if (questions.Count == 0)
+                {
+                    MessageBox.Show("No questions found!");
+                    return;
+                }
 
-                cmd.Parameters.AddWithValue(
-                    "@d",
-                    cbDifficulty.Text);
+                // 👉 OPEN QUIZ FORM
+                QuizForm qf = new QuizForm(
+                    currentUserId,
+                    currentUserName,
+                    questions
+                );
 
-                cmd.Parameters.AddWithValue(
-                    "@sc",
-                    score);
-
-                cmd.Parameters.AddWithValue(
-                    "@t",
-                    total);
-
-                cmd.ExecuteNonQuery();
-
-                MessageBox.Show(
-                    $"Quiz Finished!\n\nScore: {score}/{total}");
+                qf.Show();
+                this.Hide();
             }
             catch (Exception ex)
             {
-                MessageBox.Show(
-                    "Quiz Error\n\n" + ex.Message);
+                MessageBox.Show(ex.Message);
             }
         }
     }
